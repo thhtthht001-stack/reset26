@@ -1,3 +1,5 @@
 build
+reset26/
+.DS_Store
 RootHelper/.theos
 RootHelper/.theos/*
