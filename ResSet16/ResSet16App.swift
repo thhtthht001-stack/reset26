@@ -22,6 +22,10 @@ struct ResSet16App: App {
     func checkAndEscape() {
 #if targetEnvironment(simulator)
 #else
+        if showUnsupportedResolutionNoticeIfNeeded() {
+            return
+        }
+
         var supported = false
         var needsTrollStore = false
         if #available(iOS 16.2, *) {

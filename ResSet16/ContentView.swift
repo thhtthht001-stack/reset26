@@ -96,6 +96,9 @@ struct ContentView: View {
     }
     
     func setResolution() {
+        if showUnsupportedResolutionNoticeIfNeeded() {
+            return
+        }
         do {
             let tmpPlistURL = URL(fileURLWithPath: "/var/tmp/com.apple.iokit.IOMobileGraphicsFamily.plist")
             try? FileManager.default.removeItem(at: tmpPlistURL)
