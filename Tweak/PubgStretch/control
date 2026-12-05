@@ -1,0 +1,10 @@
+Package: com.sourceloc.pubgstretch
+Name: PubgStretch
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Section: Tweaks
+Description: Stretched resolution for PUBG Mobile on rootless jailbreaks.
+ Change width, height and scale in
+ /var/jb/Library/Preferences/com.sourceloc.pubgstretch.plist
+Maintainer: sourceloc
+Author: sourceloc
